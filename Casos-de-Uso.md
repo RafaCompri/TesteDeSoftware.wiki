@@ -1,4 +1,4 @@
-# DIAGRAMA DE CASOS DE
+# DIAGRAMA DE CASOS DE USO
 
 - Diagrama de Casos de Uso do Projeto Judocas
 
